@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies</title>
+  <link rel="icon" type="image/x-icon" href="images/C-logo1.png">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <a class="navbar-brand" href="http://localhost:2024">
+      <img src="images/unnamed1.png" alt="Cineflix Logo" style="width: 135px; height: 35px; margin-left: 20px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024/Series">Web Series</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024/Movies">Movies</a>
+        </li>
+      </ul>
+    </div>
+    <form class="form-inline my-2 my-lg-0 ml-auto" onsubmit="return false;">
+        <input id="searchInput" class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-danger my-2 my-sm-0" type="submit" onclick="searchMovies()">Search</button>
+      </form>
+  </nav>
+<section>
+  <div class="container1">
+    <div class="box1 border b">
+      <a href="http://localhost:2024/maze_runner">
+        <img src="images/themaze.jpeg" style="width: 250px; height: 400px; border-radius: 10px;">
+        <p style="display:flex; justify-content:center; font-weight:300; font-style:bold; color:white;">The Maze Runner</p>
+      </a>
+    </div>
+
+    <div class="box1 border b">
+      <a href="http://localhost:2024/Free_guy">
+        <img src="images/freeguy.jpg" style="width: 250px; height: 400px; border-radius: 10px;">
+        <p style="display:flex; justify-content:center; font-weight:300; font-style:bold; color:white;">Free Guy</p>
+      </a>
+    </div>
+
+    <div class="box1 border b">
+      <a href="http://localhost:2024/Edge_of_tomorrow">
+        <img src="images/edge of tomorrow.jpg" style="width: 250px; height: 400px; border-radius: 10px;">
+        <p style="display:flex; justify-content:center; font-weight:300; font-style:bold; color:white;">Edge Of Tomorrow</p>
+      </a>
+    </div>
+
+    <div class="box1 border b">
+      <a href="http://localhost:2024/Battleship">
+        <img src="images/Battleship.jpg" style="width: 250px; height: 400px; border-radius: 10px;">
+        <p style="display:flex; justify-content:center; font-weight:300; font-style:bold; color:white;">Battleship</p>
+      </a>
+    </div>
+
+    <div class="box5 border b">
+        <div class="img1"></div>
+        <div class="para1"><p>Ready Player One</p></div> 
+    </div>
+
+    <div class="box6 border b">
+        <div class="img1"></div>
+        <div class="para1"><p>Independence Day: Resurgence</p></div> 
+    </div>
+    <div class="box7 border b">
+        <div class="img1"></div>
+        <div class="para1"><p>John Wick</p></div> 
+    </div>
+
+    <div class="box8 border b">
+        <div class="img1"></div>
+        <div class="para1"><p>The Matrix</p></div> 
+    </div>
+  </div>
+</section>
+</body>
+</html>

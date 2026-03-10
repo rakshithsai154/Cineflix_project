@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies | Battleship</title>
+  <link rel="icon" type="image/x-icon" href="images/C-logo1.png">
+  <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark" id="navbar">
+    <a class="navbar-brand" href="Home.html">
+      <img src="images/unnamed1.png" alt="Cineflix Logo" style="width: 135px; height: 35px; margin-left: 20px;">
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024/Series">Web Series</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="http://localhost:2024/Movies">Movies</a>
+        </li>
+      </ul>
+    </div>
+    <form class="form-inline my-2 my-lg-0 ml-auto" onsubmit="return false;">
+      <input id="searchInput" class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-danger my-2 my-sm-0" type="submit" onclick="searchMovies()">Search</button>
+    </form>
+  </nav>
+  <div class="container2 p-5 my-5 border">
+    <video width="80%" height="40%" controls>
+      <source src="images/Battleship.jpg" type="video/mp4">
+      <source src="video-file.ogg" type="video/ogg">
+    </video>
+    <br>
+    <div class="row">
+    <div class="col-md-4">
+      <img src="images/Battleship.jpg" alt="Battleship Movie Poster" style="width: 300px; height: 450px; margin-left: 32%;">
+    </div>
+    <div id="info" style="margin-left: 11% ;">
+      <h1>Battleship</h1>
+      <p>IMDb Rating: 5.8/10</p>
+      <p>2012 | PG-131h | 2h 11m</p>
+      <p>Cast : Alexander Skarsgård, Brooklyn Decker, Liam Neeson</p>
+      <p>Director : Peter Berg</p>
+      <p>Release date : 13 April 2012 (India)</p>
+      <p>Plot : <br>An international fleet of ships encounter an alien armada and discover their destructive goals. To defeat their enemies, they are forced to fight an intense battle on sea, land and air.</p>
+    </div>
+    </div>
+  </div>
+</body>
+</html>

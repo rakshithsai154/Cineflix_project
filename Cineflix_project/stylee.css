@@ -1,0 +1,635 @@
+
+body {
+    background-color: #141414;
+    color: white;
+  }  
+  .navbar {
+    background-color: #141414;
+  }
+
+  
+.form-inline {
+  display: flex;
+  align-items: center;
+}
+
+#searchInput {
+  width: 200px;
+  transition: width 0.4s ease-in-out;
+}
+
+#searchInput:focus {
+  width: 300px;
+}
+
+  
+  .hero {
+    align-items: center;
+    justify-content: center;
+    background-image: url('.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+  background: none;
+  border: none;
+  outline: none;               
+  box-shadow: none;            
+  width: 60px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .carousel-control-prev:hover,
+  .carousel-control-next:hover {
+    transform: scale(1.5);  
+    opacity: 1;             
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+  background-color: transparent;
+  opacity: 0.2; 
+  transition: opacity 0.3s ease; 
+  }
+
+  .carousel-control-prev-icon:hover,
+  .carousel-control-next-icon:hover {
+    opacity: 0.8; 
+  }
+  
+  .custom-caption {
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+  }
+  
+  .carousel-item:hover .custom-caption {
+    opacity: 1;
+  }
+  
+  .custom-caption h3, .custom-caption p {
+    transform: translateY(20px);
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .carousel-item:hover .custom-caption h3,
+  .carousel-item:hover .custom-caption p {
+    transform: translateY(0);
+  }
+  
+  .custom-caption a {
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+  }
+  
+  .custom-caption a:hover {
+    background-color: #fff !important;
+    color: #000 !important;
+    transform: scale(1.1);
+  }
+  
+  .hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+  .movies {
+    background-color: #181818;
+  }
+  
+  .movies h2 {
+    margin-bottom: 20px;
+  }
+  
+  .movies img {
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+    height: 450px;
+    width: 450px;
+  }
+  .movies img:hover {
+    transform: scale(1.05);
+  }
+  .footer {
+    background-color: #181818;
+    padding: 20px 0;
+    color: white;
+  }
+  
+  .footer ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer ul li {
+    display: inline;
+    margin: 0 10px;
+  }
+  
+  .footer ul li a {
+    color: #999;
+    text-decoration: none;
+  }
+  
+  .footer ul li a:hover {
+    text-decoration: underline;
+  }
+  .footer-left{
+    color: #999;
+    font-size: small;
+  }
+
+  .container1{
+    background-color: #141414;
+    height:1200px;
+    width:80%;
+    margin-top: 10%;
+    margin-left: 10%;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+}
+
+/* Movies */
+
+.box1{
+    height:400px;
+    width:250px;
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    transition:transform 0.2s ease;
+    
+}
+.para1{
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+    margin-top:400px;
+}
+.txt1
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+}
+.box2{
+    height:400px;
+    width:250px;
+    background-image:url("images/freeguy.jpg");
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    transition:transform 0.2s ease;
+    
+}
+.para2{
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+}
+.txt2
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+    margin-top:1.5px;
+    
+
+}
+.box3{
+    height:400px;
+    width:250px;
+    background-image:url("images/edge\ of\ tomorrow.jpg");
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    transition:transform 0.2s ease;
+    
+}
+.para3{
+    
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+}
+.txt3
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+    margin-top:1.5px;
+    background-color: #212529;
+
+}
+.box4{
+    height:400px;
+    width:250px;
+    background-image:url("images/John\ wick\ .jpg");
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    transition:transform 0.2s ease;
+    
+}
+.para4{
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+}
+.txt4
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+    
+
+}
+.box5{
+    height:400px;
+    width:250px;
+    background-image:url("images/ReadyPlayerOne.jpeg");
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    border:2px solid transparent;
+    transition:transform 0.2s ease;
+    
+}
+.border:hover{
+    border: 2px solid beige;
+}
+.para5{
+    
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+}
+.txt5
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+    margin-top:1.5px;
+    background-color: #212529;
+
+}
+.box6{
+    height:400px;
+    width:250px;
+    background-image:url("images/independence\ day\ resurgence.jpg");
+    border-radius:10px;
+    background-size:cover;
+    display:block;
+    margin-bottom:200px;
+    transition:transform 0.2s ease;
+    
+}
+.para6{
+    
+    display:flex;
+    justify-content:center;
+    font-weight:300;
+    font-style:bold;
+    color:white;
+}
+.txt6
+{
+    font-weight:300;
+    display:flex;
+    justify-content:center;
+    margin-top:1.5px;
+
+}
+.box7{
+  height:400px;
+  width:250px;
+  background-image:url("images/John\ wick\ .jpg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+}
+.para7{
+  
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+}
+.txt7
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top:1.5px;
+  
+
+}
+.box8{
+  height:400px;
+  width:250px;
+  background-image:url("images/Thematrix.jpg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+}
+.para8{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+}
+.txt8
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top:1.5px;
+}
+.box1:hover{
+  transform:scale(1.1);
+}
+.box2:hover{
+  transform:scale(1.1);
+}
+.box3:hover{
+  transform:scale(1.1);
+}
+.box4:hover{
+  transform:scale(1.1);
+}
+.box5:hover{
+  transform:scale(1.1);
+}
+.box6:hover{
+  transform:scale(1.1);
+}
+.box7:hover{
+  transform:scale(1.1);
+}
+.box8:hover{
+  transform:scale(1.1);
+}
+video{
+  margin-left: 10%;
+  margin-top: 2%;
+}
+
+/* Series */
+
+
+.box11{
+  height:400px;
+  width:250px;
+  background-image:url("images/GOT.jpg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+  
+}
+.para11{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt11
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center
+}
+.box12{
+  height:400px;
+  width:250px;
+  background-image:url("images/vikings.jpeg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+  
+}
+.para12{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt12
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top: 1.5px;
+  
+
+}
+.box13{
+  height:400px;
+  width:250px;
+  background-image:url("images/Moneyheist.jpeg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+  
+}
+.para13{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt13
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top:1.5px;
+  background-color: #212529;
+
+}
+.box14{
+  height:400px;
+  width:250px;
+  background-image:url("images/squid\ game.jpg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  transition:transform 0.2s ease;
+  
+}
+.para14{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt14
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center
+  
+
+}
+.box15{
+  height:400px;
+  width:250px;
+  background-image:url("images/Breaking\ bad.jpg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  border:2px solid transparent;
+  transition:transform 0.2s ease;
+  
+}
+.para15{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt15
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top:1.5px;
+  background-color: #212529;
+
+}
+.box16{
+  height:400px;
+  width:250px;
+  background-image:url("images/witcher.jpeg");
+  border-radius:10px;
+  background-size:cover;
+  display:block;
+  margin-bottom:200px;
+  transition: transform 0.2s ease;
+  
+}
+.para16{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt16
+{
+  font-weight:300;
+  display:flex;
+  justify-content:center;
+  margin-top:1.5px;
+
+}
+.box17{
+height:400px;
+width:250px;
+background-image:url("images/Flash.jpg");
+border-radius:10px;
+background-size:cover;
+display:block;
+transition:transform 0.2s ease;
+}
+.para17{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt17
+{
+font-weight:300;
+display:flex;
+justify-content:center;
+margin-top:1.5px;
+
+
+}
+.box18{
+height:400px;
+width:250px;
+background-image:url("images/strangerthings.png");
+border-radius:10px;
+background-size:cover;
+display:block;
+transition:transform 0.2s ease;
+}
+.para18{
+  display:flex;
+  justify-content:center;
+  font-weight:300;
+  font-style:bold;
+  color:white;
+  margin-top:400px;
+}
+.txt18
+{
+font-weight:300;
+display:flex;
+justify-content:center;
+margin-top:1.5px;
+}
+
+
+.box11:hover{
+  transform:scale(1.1);
+}
+.box12:hover{
+  transform:scale(1.1);
+}
+.box13:hover{
+  transform:scale(1.1);
+}
+.box14:hover{
+  transform:scale(1.1);
+}
+.box15:hover{
+  transform:scale(1.1);
+}
+.box16:hover{
+  transform:scale(1.1);
+}
+.box17:hover{
+  transform:scale(1.1);
+}
+.box18:hover{
+  transform:scale(1.1);
+}
